@@ -40,7 +40,7 @@ Atualmente, direciono meus estudos e projetos para **Quality Engineering, automa
 - Postman
 - Swagger / OpenAPI
 - REST APIs
-- Microservices Testing
+- Microserviços
 
 **Linguagens e banco de dados**
 - JavaScript
@@ -95,6 +95,7 @@ Minha trajetória inclui projetos e experiências em organizações dos segmento
 - Validação de fluxos críticos de pagamentos, estornos e agendamentos.
 - Análise de dados, APIs e logs para identificação de comportamentos inesperados.
 - Atuação preventiva na identificação de riscos em atualizações de aplicações mobile.
+- Especialista em PIX e sistemas jurídicos bancários.
 
 ---
 
@@ -130,18 +131,10 @@ Utilizo este GitHub como espaço para compartilhar projetos práticos, estudos, 
 
 ---
 
-## 💡 Como penso sobre qualidade
-
-> Qualidade não é apenas identificar defeitos. É compreender o negócio, antecipar riscos e construir confiança em cada entrega de software.
-
-Acredito que o papel de QA vai além da execução de cenários: envolve pensamento crítico, colaboração, visão sistêmica e responsabilidade sobre a experiência e a confiabilidade do produto.
-
----
-
 ## 🌐 Vamos nos conectar?
 
 - 💼 LinkedIn: [linkedin.com/in/leandragb](https://www.linkedin.com/in/leandragb/)
-- 🐙 GitHub: [Meus projetos e estudos](https://github.com/)
+- 🐙 GitHub: [Meus projetos e estudos](https://github.com/leandrizita)
 
 ---
 
