@@ -1,4 +1,4 @@
-# Olá! Eu sou a Leandra Gomes Barbosa 👋
+# Olá! Eu sou a Leandra Barbosa 👋
 
 ### Senior QA Engineer | Quality Engineering | Test Automation | AI Quality Engineering
 
