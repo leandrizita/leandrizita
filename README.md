@@ -95,7 +95,7 @@ Minha trajetória inclui projetos e experiências em organizações dos segmento
 - Validação de fluxos críticos de pagamentos, estornos e agendamentos.
 - Análise de dados, APIs e logs para identificação de comportamentos inesperados.
 - Atuação preventiva na identificação de riscos em atualizações de aplicações mobile.
-- Especialista em PIX e sistemas jurídicos bancários.
+- Atuação em testes de acessibilidade para PCD.
 
 ---
 
